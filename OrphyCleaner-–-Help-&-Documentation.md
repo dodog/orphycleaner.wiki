@@ -45,13 +45,13 @@ When you select a folder in the interface:
 ## 💾 Files used and saved
 OrphyCleaner stores some information locally:
 
-- **`~/.orphycleaner_pkg_cache.json`**  
+- **`~/.cache/orphycleaner/orphycleaner_pkg_cache.json`**  
   - Cache of package descriptions.  
   - Prevents repeated lookups for the same package/folder.  
   - Keys are prefixed with their source, e.g. `pacman:pkgname`, `aur:pkgname`, or `flatpak:pkgname`.  
   - To clear the cache, simply **delete this file**.  
 
-- **`~/.config/kept_folders.txt`**  
+- **`~/.local/share/orphycleaner/kept_folders.txt`**  
   - List of folders marked as **kept**.  
   - Prevents OrphyCleaner from suggesting them for cleanup again.  
   - You can edit or delete this file manually if needed.  
@@ -61,7 +61,7 @@ OrphyCleaner stores some information locally:
 ## ⚙️ Caching and negative results
 - If a package is **not found** in Pacman, AUR, or Flatpak, OrphyCleaner saves a placeholder (`"<not found>"` or `"Description not found"`) in the cache.  
 - This avoids repeated long lookups for missing packages.  
-- To force a fresh check (e.g. if the package later becomes available), delete `~/.orphycleaner_pkg_cache.json`.  
+- To force a fresh check (e.g. if the package later becomes available), delete `~/.cache/orphycleaner/orphycleaner_pkg_cache.json`.  
 
 ---
 
@@ -84,8 +84,8 @@ Make sure yay/paru (for AUR) or Flatpak is installed and available in your PATH.
 
 **Q: What if I don’t want OrphyCleaner to remember my choices?**  
 Delete both:
-- `~/.orphycleaner_pkg_cache.json`  
-- `~/.config/kept_folders.txt`  
+- `~/.cache/orphycleaner/orphycleaner_pkg_cache.json`  
+- `~/.local/share/orphycleaner/kept_folders.txt`  
 
 ---
 
