@@ -1,5 +1,3 @@
-# OrphyCleaner – Help & Documentation
-
 ## 📌 Overview
 **OrphyCleaner** is a tool that scans your Linux system for orphaned or unused application folders and helps you decide whether to keep or remove them.  
 It provides descriptions of applications using multiple sources (Pacman, AUR, Flatpak) to make it easier to identify what a folder belongs to.
