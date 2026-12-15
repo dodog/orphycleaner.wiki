@@ -1,6 +1,5 @@
 # OrphyCleaner – Help & Documentation
 
-Version 2.1.0 · License AGPL-3.0-or-later · https://orphycleaner.mayday.sk · https://github.com/dodog/orphycleaner
 
 ## 📌 Overview
 **OrphyCleaner** scans your home directory for config and data folders left behind by applications you no longer have installed. It sorts every folder into one of four categories and tells you **why** (the *Match* line), so you can decide what to keep and what to remove.
